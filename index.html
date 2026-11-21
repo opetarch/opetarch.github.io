@@ -277,12 +277,12 @@ footer b{display:block;color:var(--blue);font-family:var(--f-mono);font-size:.68
 <section class="sheet" id="v-home" data-view="home">
   <div class="hero">
     <figure>
-      <img id="hero-img" data-k="templeton2" src="img/templeton2-ai.jpg" alt="Rendering of a six-storey mixed-use residential building with brick-red balcony bays and street-level retail">
+      <img id="hero-img" data-k="henderson1" src="img/henderson1.jpg" alt="Rendering of a multi-family residential building with white panels, brick bays and a cantilevered top floor">
     </figure>
     <div class="titleblock" aria-label="Featured project">
-      <div class="full"><span class="mono">Featured project</span><strong>1350 Templeton Avenue</strong></div>
+      <div class="full"><span class="mono">Featured project</span><strong>542 Henderson Highway</strong></div>
       <div><span class="mono">Location</span>Winnipeg, MB</div>
-      <div><span class="mono">Program</span>Mixed-use residential</div>
+      <div><span class="mono">Program</span>Multi-family residential</div>
     </div>
   </div>
 
@@ -336,7 +336,7 @@ footer b{display:block;color:var(--blue);font-family:var(--f-mono);font-size:.68
       <h1>Projects</h1>
       <div class="sheet-no">Sheet<b>A-101</b>Selected work, 2013 to 2026</div>
     </div>
-    <p class="lede" style="padding-top:24px">Work from Winnipeg, Cairo, Shenzhen, Doha and beyond. Projects shown include work our team completed at previous firms, each credited to its architect of record.</p>
+    <p class="lede" style="padding-top:24px">Work from Winnipeg, Cairo, Shenzhen, Doha and beyond. Projects shown include work our team completed at previous firms, shown with credit to the original architect of record.</p>
     <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
     <div class="pgrid" id="pgrid"></div>
 
@@ -426,30 +426,15 @@ footer b{display:block;color:var(--blue);font-family:var(--f-mono);font-size:.68
 
 <script>
 const P = [
- {id:"templeton",aor:"Affinity Architecture Inc.",t:"1350 Templeton Avenue",loc:"Winnipeg, MB",yr:2022,cat:"Multi-family",region:"Canada",imgs:["templeton2","templeton1"],
-  d:"A six-storey residential building with commercial units at grade. Brick-red balcony bays break up a long frontage and give each unit a visible outdoor room.",
-  facts:[["Program","Mixed-use residential with retail at grade"]]},
- {id:"river",aor:"Affinity Architecture Inc.",t:"586 to 588 River Avenue",loc:"Winnipeg, MB",yr:2023,cat:"Multi-family",region:"Canada",imgs:["river1","river2"],
-  d:"Infill residential building. A glazed curved corner marks the entrance and turns the building toward the street.",
-  facts:[["Program","Multi-family residential"]]},
- {id:"sikh",aor:"Affinity Architecture Inc.",t:"Sikh Place of Worship",loc:"2762 King Edward St, Winnipeg",yr:2022,cat:"Institutional",region:"Canada",imgs:["sikh"],
-  d:"A gurdwara with shrine, prayer hall, dining hall and residential suites. GFRC domes and decorative panels carry the building's identity on a noncombustible frame.",
-  facts:[["Occupancy","Assembly (A-2), with C suites"],["Occupant load","1,350"],["Construction","Noncombustible"]]},
- {id:"court",aor:"Affinity Architecture Inc.",t:"1245 and 1255 Court Avenue",loc:"Winnipeg, MB",yr:2023,cat:"Multi-family",region:"Canada",imgs:["court"],
-  d:"Residential concept with a landscaped frontage, explored in several facade options.",
-  facts:[["Program","Residential"]]},
- {id:"portage",aor:"Affinity Architecture Inc.",t:"2140 Portage Avenue",loc:"Winnipeg, MB",yr:2022,cat:"Multi-family",region:"Canada",imgs:["portage1","portage2"],
-  d:"A mid-rise apartment building on Portage Avenue, carried through to the 99% owner review set.",
-  facts:[["Program","Multi-family residential"]]},
- {id:"wardlaw",aor:"Affinity Architecture Inc.",t:"349 Wardlaw Avenue",loc:"Winnipeg, MB",yr:2022,cat:"Multi-family",region:"Canada",imgs:["wardlaw1","wardlaw3"],
-  d:"Four-storey infill apartment building in a mature neighbourhood, issued for construction in 2022.",
-  facts:[["Program","Multi-family residential"]]},
- {id:"seasons",aor:"Affinity Architecture Inc.",t:"Seasons of Tuxedo, Lots 20 to 25",loc:"Winnipeg, MB",yr:2022,cat:"Planning",region:"Canada",imgs:["seasons2","seasons1"],
-  d:"Site layout and massing options for several multi-family lots in a large mixed-use development.",
-  facts:[["Program","Multi-family, site planning"]]},
- {id:"kings",aor:"Affinity Architecture Inc.",t:"The King's School",loc:"Winnipeg, MB",yr:2022,cat:"Institutional",region:"Canada",imgs:["kingsschool"],
-  d:"Exterior rendering of a new school building.",
-  facts:[["Program","Education"]]},
+ {id:"henderson",own:1,t:"542 Henderson Highway",loc:"Winnipeg, MB",yr:2025,cat:"Multi-family",region:"Canada",imgs:["henderson1","henderson2"],
+  d:"A multi-family residential building on Henderson Highway. White panels, brick and dark glazing are set in vertical bays, with a cantilevered top floor marking the corner. Design was carried through rezoning and development applications with the City.",
+  facts:[["Program","Multi-family residential"],["Services","Design, rezoning and development applications"]]},
+ {id:"ablution",own:1,t:"Mosque Ablution Area Renovation",loc:"Winnipeg, MB",yr:2026,cat:"Institutional",region:"Canada",imgs:["ablution1","ablution2"],
+  d:"Renovation of the washrooms and ablution (wudu) area of a Winnipeg mosque. Built-in seating at each tap, durable tile and easy-to-clean surfaces are laid out for heavy use around prayer times.",
+  facts:[["Program","Renovation, institutional"]]},
+ {id:"portal",own:1,t:"Living Portal",loc:"Osborne Village, Winnipeg",yr:2025,cat:"Landscape",region:"Canada",imgs:["portal"],
+  d:"A seasonal canopy proposed for a public green: a steel ring frame wrapped in climbing morning glory, with two benches facing each other inside. Built from simple parts so it can be taken down and reused at the end of the season.",
+  facts:[["Program","Public installation"],["Status","Competition entry"]]},
  {id:"fortune",t:"Fortune Resort",loc:"Ngapali Beach, Myanmar",yr:2019,cat:"Hospitality",region:"International",imgs:["fortune"],
   d:"A beach resort of 143 rooms with sea cottages over the water, bungalows, villas, sky pools with infinity edges and an offshore wave breaker that calms a swimming lagoon.",
   facts:[["Program","143 rooms, 43 sea cottages, 26 bungalows, 10 villas"]]},
@@ -484,10 +469,10 @@ const P = [
 const SVC = [
  {t:"Architectural design",s:"Houses, multi-family, commercial and institutional buildings, from concept to construction documents.",
   items:["Feasibility and zoning studies","Concept and schematic design","Design development","Construction documents and outline specifications","Renovations, additions and tenant fit-ups"],
-  proof:"Multi-family housing and a large place of worship in Winnipeg."},
+  proof:"Multi-family housing and institutional renovations in Winnipeg."},
  {t:"Landscape architecture",s:"Site plans, planting, hardscape and outdoor rooms that work in a Manitoba winter as well as summer.",
   items:["Site and landscape plans","Planting design and native species selection","Hardscape, grading intent and stormwater features","Courtyards, roof gardens and amenity spaces","Public installations"],
-  proof:"Landscape construction for the Central Business District of Egypt's New Administrative Capital; landscape design for multi-family sites in Winnipeg."},
+  proof:"Landscape construction for the Central Business District of Egypt's New Administrative Capital; public installation designs in Winnipeg."},
  {t:"Building code review",s:"Code analysis early, so the design is right before the City sees it.",
   items:["Manitoba Building Code and NBC analysis, Part 3 and Part 9","Occupancy, fire separation and exiting reviews","Life safety reviews of existing buildings","Energy code compliance reviews","Change of use assessments"],
   proof:"Code reviews for assembly, residential and commercial buildings in Winnipeg."},
@@ -505,14 +490,14 @@ const SVC = [
   proof:"Multi-family and institutional projects in Winnipeg and abroad."},
  {t:"Community and site planning",s:"Arranging buildings, streets and open space so a whole site works, not just one building.",
   items:["Master plans and site layouts","Massing and density studies","Shadow studies","Public realm and streetscape","Phasing plans"],
-  proof:"Seasons of Tuxedo lot studies; Xiaomeisha Ocean City master plan."},
+  proof:"Site planning for multi-family housing in Winnipeg; Xiaomeisha Ocean City master plan."},
  {t:"Visualization",s:"Renderings and animations that let clients, lenders and neighbours see the project before it is built.",
   items:["Photorealistic exterior and interior renderings","Aerial views","Walkthrough animations","Marketing images"],
   proof:"Rendering work for projects in Canada, China and Myanmar."}
 ];
 
 const $=s=>document.querySelector(s);
-const AI=new Set(["templeton2","templeton1","river1","river2","court","kingsschool","bamboo","sikh","orabi","villas3","mandalay","szairport","maclehose","warminghut"]);
+const AI=new Set(["bamboo","orabi","villas3","mandalay","szairport","maclehose","warminghut"]);
 const useAI=true;
 const img=k=>(useAI&&AI.has(k))?`img/${k}-ai.jpg`:`img/${k}.jpg`;
 const aiBadge=k=>"";
@@ -524,7 +509,7 @@ function card(p,cls=""){
   </button>`;
 }
 // featured
-const feat=[["templeton","f-a"],["fortune","f-b"],["sikh","f-c"],["ocean","f-d"],["villas","f-e"]];
+const feat=[["henderson","f-a"],["fortune","f-b"],["portal","f-c"],["ocean","f-d"],["ablution","f-e"]];
 $("#featured").innerHTML=feat.map(([id,c])=>card(P.find(p=>p.id===id),c)).join("");
 // service index
 $("#svc-index").innerHTML=SVC.slice(0,6).map((s,i)=>`<div><span class="bubble">${i+1}</span><div><h3>${s.t}</h3><p>${s.s}</p></div></div>`).join("");
@@ -557,7 +542,7 @@ function openP(id){
   const show=k=>{$("#pd-img").src=img(k);$("#pd-img").alt=p.t;document.querySelectorAll("#pd-thumbs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));};
   $("#pd-cat").textContent=`${p.cat}, ${p.yr}`; $("#pd-title").textContent=p.t; $("#pd-desc").textContent=p.d;
   $("#pd-dl").innerHTML=[["Location",p.loc],...p.facts].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("");
-  $("#pd-credit").textContent=p.aor?("Architect of record: "+p.aor.replace(/\.$/,"")+". Shown as prior work of our team."):"Images shown with credit to the original architect of record.";
+  $("#pd-credit").textContent=p.own?"":"Images shown with credit to the original architect of record.";
   $("#pd-thumbs").innerHTML=p.imgs.length>1?p.imgs.map(k=>`<button data-k="${k}" aria-label="Show image"><img src="${img(k)}" alt=""></button>`).join(""):"";
   show(p.imgs[0]);
   $("#pd-thumbs").onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.k);};
